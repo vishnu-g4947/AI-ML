@@ -23,3 +23,7 @@ Currently learning and implementing Machine Learning concepts.
 ## Author
 
 [Vishnu Gabani](https://github.com/vishnu-g4947)
+
+## Datasets
+
+[View datasets used in Machine Learning](../Datasets/)
